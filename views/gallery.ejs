@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery | Wedding, Pre-Wedding & Event Photography Portfolio</title>
+    <meta
+      name="description"
+      content="Explore our gallery of wedding, pre-wedding, maternity, and event photography. Each picture by  captures love, emotions, and unforgettable stories beautifully."
+    />
+    <link rel="icon" href="images/favicon.png" type="image/png" />
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+  </head>
+
+  <body class="">
+    <%- include('components/header') %>
+    <!-- Banner -->
+    <section
+      class="relative w-full h-80 lg:h-[400px] overflow-hidden flex justify-center items-center before:bg-[#b9a590] before:w-[1000px] before:h-[1000px] before:z-10 before:absolute before:bottom-0 before:left-1/2 before:-translate-x-1/2 before:scale-[4.5] before:origin-bottom before:rounded-full mb-10"
+    >
+      <div
+        class="lg:max-w-[1300px] mx-auto flex px-5 py-10 md:py-20 lg:pb-28 lg:pt-0 md:flex-row flex-col items-center relative z-20"
+      >
+        <div
+          class="mt-16 lg:mt-32 flex items-center justify-center flex-col w-full"
+        >
+          <h3
+            class="text-3xl text-center md:text-4xl text-white relative z-0 mx-auto sm:text-3xl font-bold tracking-wider lg:text-5xl font-cormorant-garamond"
+          >
+            Gallery
+          </h3>
+          <nav class="px-6 mt-2 z-0">
+            <ol class="flex text-center justify-center">
+              <li>
+                <p class="text-white font-semibold font-mulish text-lg">
+                  Where Every Stroke Tells a Story !
+                </p>
+              </li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-base-100 py-8 sm:py-16 lg:py-24">
+      <div class="mx-auto lg:max-w-[1300px] px-4">
+        <div class="mb-12 space-y-4 text-center sm:mb-16 lg:mb-24">
+          <h2
+            class="text-base-content text-2xl font-semibold md:text-3xl lg:text-4xl"
+          >
+            <span class="relative z-1 font-bold">
+              Explore our
+              <span
+                class="from-primary absolute start-0 bottom-1 -z-1 h-0.5 w-full bg-gradient-to-r to-transparent to-80%"
+                aria-hidden="true"
+              ></span>
+            </span>
+            Gallery
+          </h2>
+          <p class="text-base-content/80 text-xl">
+            Explore our gallery to learn more about our amazing products and
+            their features.
+          </p>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-2">
+          <div>
+            <img
+              src="https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-8.png"
+              alt="Coastal cliffs and ocean view"
+              class="rounded-box aspect-5/4 min-h-121.75 object-cover"
+            />
+          </div>
+
+          <div class="grid grid-cols-2 gap-6">
+            <img
+              src="https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-9.png"
+              alt="Silhouettes on beach"
+              class="rounded-box aspect-5/4 min-h-57.75 object-cover"
+            />
+            <img
+              src="https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-10.png"
+              alt="Snowy mountain peaks"
+              class="rounded-box aspect-5/4 min-h-57.75 object-cover"
+            />
+            <img
+              src="https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-11.png"
+              alt="Rolling green hills"
+              class="rounded-box aspect-5/4 min-h-57.75 object-cover"
+            />
+            <img
+              src="https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-12.png"
+              alt="Sunset landscape"
+              class="rounded-box aspect-5/4 min-h-57.75 object-cover"
+            />
+          </div>
+
+          <div class="grid grid-cols-2 gap-6">
+            <img
+              src="https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-13.png"
+              alt="Silhouettes on beach"
+              class="rounded-box aspect-5/4 min-h-57.75 object-cover"
+            />
+            <img
+              src="https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-14.png"
+              alt="Snowy mountain peaks"
+              class="rounded-box aspect-5/4 min-h-57.75 object-cover"
+            />
+            <img
+              src="https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-15.png"
+              alt="Rolling green hills"
+              class="rounded-box aspect-5/4 min-h-57.75 object-cover"
+            />
+            <img
+              src="https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-16.png"
+              alt="Sunset landscape"
+              class="rounded-box aspect-5/4 min-h-57.75 object-cover"
+            />
+          </div>
+          <div>
+            <img
+              src="https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-17.png"
+              alt="Coastal cliffs and ocean view"
+              class="rounded-box aspect-5/4 min-h-121.75 object-cover"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <%- include('components/footer') %>
+  </body>
+</html>

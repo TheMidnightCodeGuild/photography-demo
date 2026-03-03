@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About</title>
+    <meta name="description" content="." />
+    <link rel="icon" href="images/favicon.png" type="image/png" />
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+  </head>
+
+  <body class="">
+    <%- include('components/header') %>
+    <section
+      class="relative w-full h-80 lg:h-[400px] overflow-hidden flex justify-center items-center before:bg-[#b9a590] before:w-[1000px] before:h-[1000px] before:z-10 before:absolute before:bottom-0 before:left-1/2 before:-translate-x-1/2 before:scale-[4.5] before:origin-bottom before:rounded-full mb-10"
+    >
+      <div
+        class="lg:max-w-[1300px] mx-auto flex px-5 py-10 md:py-20 lg:pb-16 lg:pt-0 md:flex-row flex-col items-center relative z-20"
+      >
+        <div
+          class="lg:mt-24 mt-16 flex items-center justify-center flex-col w-full"
+        >
+          <h3
+            class="text-4xl text-center md:text-5xl text-white relative z-0 mx-auto font-semibold font-cormorant-garamond tracking-wider lg:text-5xl mb-4"
+          >
+            Where Every Frame Feels Like Art
+          </h3>
+          <p
+            class="text-lg text-center mx-auto lg:max-w-[500px] text-white relative z-0 font-montserrat"
+          >
+            We capture emotions and craft timeless stories filled with honest
+            beauty.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- 1. HERO -->
+    <header class="relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 py-8 lg:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+          <!-- Text -->
+          <div>
+            <p
+              class="text-sm tracking-widest text-[#b9a590] font-[Mulish] mb-4 uppercase"
+            >
+              About
+            </p>
+
+            <h1
+              class="font-['Cormorant_Garamond'] text-[#015858] text-3xl sm:text-4xl md:text-5xl leading-tight"
+            >
+              Where honesty meets craftsmanship —<br />
+              we craft visuals that feel true.
+            </h1>
+
+            <p
+              class="mt-6 max-w-2xl text-base md:text-lg font-[Mulish] leading-relaxed"
+            >
+              At , luxury lives in honesty — in the small, real moments that
+              hold the most meaning. We don’t just create visuals; we create
+              connections between light and feeling, and between people and
+              memories.
+            </p>
+
+            <div class="mt-8 flex gap-4">
+              <a
+                href="/gallery"
+                class="inline-block bg-[#015858] text-white px-6 py-3 rounded-full font-[Mulish] hover:opacity-95 transition"
+                >Our Portfolio</a
+              >
+              <a
+                href="/contact-us"
+                class="inline-block border-2 border-[#b9a590] text-[#015858] px-6 py-3 rounded-full font-[Mulish] hover:bg-[#b9a590] hover:text-white transition"
+                >Contact Us</a
+              >
+            </div>
+          </div>
+
+          <!-- Right: visual card (use client-provided hero image or placeholder) -->
+          <div class="flex justify-center lg:justify-end">
+            <div
+              class="w-full max-w-md rounded-3xl overflow-hidden transform transition hover:-translate-y-2 duration-500"
+            >
+              <img
+                src="/images/services.png"
+                alt=""
+                class="w-full object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. PHILOSOPHY / STORY -->
+    <section class="py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
+          <div>
+            <h2
+              class="font-['Cormorant_Garamond'] text-3xl lg:text-4xl text-[#015858] mb-4"
+            >
+              Our Philosophy
+            </h2>
+            <p
+              class="font-[Mulish] text-base leading-relaxed text-[#545454] mb-4"
+            >
+              Founded by five with one shared vision, blends business
+              understanding, creative skill, and calm craftsmanship. Our name —
+              the art of creation — captures our ambition: to shape images that
+              move not by show, but by truth and beauty.
+            </p>
+
+            <p class="font-[Mulish] text-base leading-relaxed text-[#545454]">
+              Every project carries a promise: to handle your story with care,
+              precision, and sincerity. For us, luxury isn’t what you see — it’s
+              what you feel.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 shadow-md">
+            <h3 class="font-['Cormorant_Garamond'] text-xl text-[#2f2f2f] mb-3">
+              Our Promise
+            </h3>
+            <ul class="space-y-3 font-[Mulish] text-sm text-[#545454]">
+              <li>
+                <strong class="text-[#015858]">Care:</strong> We treat every
+                memory with thoughtful attention.
+              </li>
+              <li>
+                <strong class="text-[#015858]">Authenticity:</strong> We capture
+                moments that feel true and alive.
+              </li>
+              <li>
+                <strong class="text-[#015858]">Craft:</strong> We combine art
+                and technique for timeless visuals.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. APPROACH / ICON FEATURES -->
+    <section class="py-16 bg-theme4">
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <h3
+          class="font-['Cormorant_Garamond'] text-3xl lg:text-4xl text-[#015858] mb-4"
+        >
+          How We Work
+        </h3>
+        <p
+          class="font-[Mulish] text-base text-[#545454] max-w-2xl mx-auto mb-10"
+        >
+          A thoughtful, personalized process — from first conversation to final
+          frames — so your experience feels effortless and deeply memorable.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-8">
+          <!-- Creative Storytelling -->
+          <div
+            class="bg-white p-6 rounded-2xl shadow-md hover:shadow-xl transition"
+          >
+            <div
+              class="flex items-center justify-center w-14 h-14 rounded-full bg-[#015858]/10 mb-4 mx-auto"
+            >
+              <!-- camera/film svg -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-7 h-7 text-[#015858]"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M3 8l7.89 5.26A2 2 0 0013 13.26L21 8M3 8v9a2 2 0 002 2h14a2 2 0 002-2V8"
+                />
+              </svg>
+            </div>
+            <h4 class="font-['Cormorant_Garamond'] text-xl text-[#015858] mb-2">
+              Creative Storytelling
+            </h4>
+            <p class="font-[Mulish] text-sm text-[#545454]">
+              Every shoot is a story — we capture emotion, connection, and
+              cinematic moments that matter.
+            </p>
+          </div>
+
+          <!-- Detail & Perfection -->
+          <div
+            class="bg-white p-6 rounded-2xl shadow-md hover:shadow-xl transition"
+          >
+            <div
+              class="flex items-center justify-center w-14 h-14 rounded-full bg-[#015858]/10 mb-4 mx-auto"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-7 h-7 text-[#015858]"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M12 8c-1.657 0-3 1.343-3 3 0 1.194.707 2.222 1.723 2.724l.277.136v2.14l2-1.334V13.86l.277-.136A2.993 2.993 0 0015 11c0-1.657-1.343-3-3-3z"
+                />
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M12 3v2m0 14v2m9-9h-2M5 12H3"
+                />
+              </svg>
+            </div>
+            <h4 class="font-['Cormorant_Garamond'] text-xl text-[#015858] mb-2">
+              Detail & Perfection
+            </h4>
+            <p class="font-[Mulish] text-sm text-[#545454]">
+              We perfect light, pose and edit — so every frame reads as a
+              carefully crafted memory.
+            </p>
+          </div>
+
+          <!-- Personalized Experience -->
+          <div
+            class="bg-white p-6 rounded-2xl shadow-md hover:shadow-xl transition"
+          >
+            <div
+              class="flex items-center justify-center w-14 h-14 rounded-full bg-[#015858]/10 mb-4 mx-auto"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-7 h-7 text-[#015858]"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M17 20h5v-2a4 4 0 00-4-4h-1"
+                />
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M7 20h5v-2a4 4 0 00-4-4H7"
+                />
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M12 12a4 4 0 100-8 4 4 0 000 8z"
+                />
+              </svg>
+            </div>
+            <h4 class="font-['Cormorant_Garamond'] text-xl text-[#015858] mb-2">
+              Personalized Experience
+            </h4>
+            <p class="font-[Mulish] text-sm text-[#545454]">
+              We listen, plan, and tailor every detail — so your shoot reflects
+              only you.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TEAM -->
+    <section class="py-16">
+      <div class="max-w-7xl mx-auto px-6">
+        <h3
+          class="font-['Cormorant_Garamond'] text-3xl lg:text-4xl text-[#015858] mb-8 text-center"
+        >
+          Meet the Team
+        </h3>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- CEO -->
+          <div class="bg-white rounded-2xl p-6 shadow-md">
+            <div class="flex items-center gap-4">
+              <div class="w-28 h-28 rounded-xl bg-[#f4f0ed] overflow-hidden">
+                <!-- replace with real image -->
+                <img
+                  src="/images/user.png"
+                  alt=""
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div>
+                <h4 class="font-['Cormorant_Garamond'] text-lg text-[#2f2f2f]">
+                  team member
+                </h4>
+                <p class="text-sm text-[#b9a590] font-[Mulish]">
+                  Chief Executive Officer (CEO)
+                </p>
+              </div>
+            </div>
+            <p
+              class="mt-4 text-sm text-[#545454] font-[Mulish] leading-relaxed"
+            >
+              leads with calm vision and clear direction — blending business
+              sense with creative balance to ensure exceptional, consistent
+              work.
+            </p>
+          </div>
+
+          <!-- CFO -->
+          <div class="bg-white rounded-2xl p-6 shadow-md">
+            <div class="flex items-center gap-4">
+              <div class="w-28 h-28 rounded-xl bg-[#f4f0ed] overflow-hidden">
+                <img
+                  src="/images/user.png"
+                  alt=""
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div>
+                <h4 class="font-['Cormorant_Garamond'] text-lg text-[#2f2f2f]">
+                  team member
+                </h4>
+                <p class="text-sm text-[#b9a590] font-[Mulish]">
+                  Chief Financial Officer (CFO)
+                </p>
+              </div>
+            </div>
+            <p
+              class="mt-4 text-sm text-[#545454] font-[Mulish] leading-relaxed"
+            >
+              brings clarity and structure — ensuring every creative choice is
+              supported by planning and foresight.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 shadow-md">
+            <div class="flex items-center gap-4">
+              <div class="w-28 h-28 rounded-xl bg-[#f4f0ed] overflow-hidden">
+                <img
+                  src="/images/user.png"
+                  alt=""
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div>
+                <h4 class="font-['Cormorant_Garamond'] text-lg text-[#2f2f2f]">
+                  team member
+                </h4>
+                <p class="text-sm text-[#b9a590] font-[Mulish]">Director</p>
+              </div>
+            </div>
+            <p
+              class="mt-4 text-sm text-[#545454] font-[Mulish] leading-relaxed"
+            >
+              Parul brings warmth and design-sense — making every client journey
+              feel effortless, personal, and refined.
+            </p>
+          </div>
+        </div>
+        <!-- team grid -->
+      </div>
+    </section>
+
+    <!-- 5. CONTACT / CTA FOOTER -->
+    <footer class="py-16 bg-[#fffaf7]">
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <h4
+          class="font-['Cormorant_Garamond'] text-3xl lg:text-4xl text-[#015858] mb-4"
+        >
+          Ready to tell your story?
+        </h4>
+        <p class="font-[Mulish] text-[#545454] max-w-2xl mx-auto mb-6">
+          Get in touch and we’ll create frames that feel like you — warm, honest
+          and timeless.
+        </p>
+        <a
+          href="/contact-us"
+          class="inline-block bg-[#b9a590] hover:bg-[#015858] text-white px-8 py-3 rounded-full font-[Mulish] transition"
+          >Contact Us</a
+        >
+      </div>
+    </footer>
+    <%- include('components/footer') %>
+  </body>
+</html>

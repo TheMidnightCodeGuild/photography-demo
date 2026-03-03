@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Book Best Photographer in Indore</title>
+    <meta
+      name="description"
+      content="Get in touch with  for weddings, pre-weddings, product shoots, and events. Let’s capture your special moments with creativity and care."
+    />
+    <link rel="icon" href="images/favicon.png" type="image/png" />
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+  </head>
+
+  <body class="bg-theme4/60">
+    <%- include('components/header') %>
+    <section
+      class="relative w-full h-80 lg:h-[350px] overflow-hidden flex justify-center items-center before:bg-[#b9a590] before:w-[1000px] before:h-[1000px] before:z-10 before:absolute before:bottom-0 before:left-1/2 before:-translate-x-1/2 before:scale-[4.5] before:origin-bottom before:rounded-full mb-10"
+    >
+      <div
+        class="lg:max-w-[1300px] mx-auto flex px-5 py-10 md:py-20 lg:pb-16 lg:pt-0 md:flex-row flex-col items-center relative z-20"
+      >
+        <div
+          class="lg:mt-24 mt-16 flex items-center justify-center flex-col w-full"
+        >
+          <h3
+            class="text-4xl text-center md:text-5xl text-white relative z-0 mx-auto font-semibold font-cormorant-garamond tracking-wider lg:text-5xl mb-4"
+          >
+            Contact Us
+          </h3>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <!-- Map banner -->
+      <section class="lg:max-w-[1300px] mx-auto px-4 mt-24">
+        <div class="h-64 md:h-80 lg:h-96 overflow-hidden rounded">
+          <iframe
+            src="https://www.google.com/maps/embed?"
+            width="100%"
+            height="100%"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            class="w-full h-full"
+          ></iframe>
+        </div>
+      </section>
+
+      <!-- Content area -->
+      <section class="lg:max-w-[1300px] mx-auto px-4 lg:mt-24">
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 items-start"
+        >
+          <!-- Left column: heading, description, large portrait -->
+          <div class="lg:col-span-6 lg:mt-0 mt-4">
+            <h1
+              class="font-cormorant-garamond font-semibold text-3xl lg:text-5xl tracking-widest text-theme1 uppercase mb-3"
+            >
+              Connect Beautifully
+            </h1>
+
+            <p
+              class="text-[22px] font-semibold text-gray-500 font-cormorant-garamond italic max-w-lg mb-2"
+            >
+              Let’s transform your beautiful moments into timeless memories that
+              speak love, warmth, and emotion forever together.
+            </p>
+
+            <p
+              class="text-lg font-medium font-mulish italic text-gray-500 lg:mb-8 max-w-xl"
+            >
+              Reach out today, and let capture your story with creativity,
+              heart, and pure artistic passion.
+            </p>
+
+            <!-- Portrait / sample image -->
+            <div class="w-full max-w-xl mt-4">
+              <img
+                src="/images/2.webp"
+                alt="portrait sample"
+                class="w-full lg:h-[600px] rounded-t-full object-cover shadow-sm border border-gray-100"
+              />
+            </div>
+          </div>
+
+          <!-- Right column: form + contact info -->
+          <aside class="lg:col-span-6">
+            <form id="contact-form" class="space-y-8 max-w-lg">
+              <!-- Name -->
+              <div>
+                <input
+                  type="text"
+                  id="fullname"
+                  name="fullname"
+                  placeholder="Full Name"
+                  class="w-full p-4 focus:outline-none text-sm placeholder:uppercase placeholder:text-gray-500"
+                  required
+                />
+              </div>
+
+              <!-- Contact Number -->
+              <div>
+                <input
+                  type="text"
+                  id="mobile"
+                  name="mobile"
+                  placeholder="Contact Number"
+                  class="w-full p-4 focus:outline-none text-sm placeholder:uppercase placeholder:text-gray-500"
+                  required
+                />
+              </div>
+
+              <!-- Email -->
+              <div>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Email Address"
+                  class="w-full p-4 focus:outline-none text-sm placeholder:uppercase placeholder:text-gray-500"
+                  required
+                />
+              </div>
+
+              <!-- Additional Details / Remarks -->
+              <div>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Additional Details / Remarks"
+                  rows="5"
+                  class="w-full border-0 p-3 focus:outline-none text-sm placeholder:uppercase placeholder:text-gray-500"
+                  required
+                ></textarea>
+              </div>
+
+              <!-- Error Message -->
+              <div id="errMsg"></div>
+
+              <!-- Send button -->
+              <div>
+                <button
+                  type="submit"
+                  id="submit-btn"
+                  class="px-16 py-3 bg-theme1 font-cormorant-garamond text-lg font-semibold tracking-widest uppercase text-white"
+                >
+                  Send
+                </button>
+              </div>
+            </form>
+
+            <!-- Contact details -->
+            <div class="mt-12 text-gray-500">
+              <div class="mb-4">
+                <h4
+                  class="text-xl lg:text-2xl font-cormorant-garamond text-neutral-600 font-bold tracking-widest mb-1"
+                >
+                  Email
+                </h4>
+                <p class="font-mulish font-medium text-base text-gray-500">
+                  <a
+                    href="mailto:studio@gmail.com"
+                    class="hover:text-neutral-700 transition-colors duration-200"
+                  >
+                    studio@gmail.com
+                  </a>
+                </p>
+              </div>
+
+              <div class="mb-4">
+                <h4
+                  class="text-xl lg:text-2xl font-cormorant-garamond text-neutral-600 font-bold tracking-widest mb-1"
+                >
+                  Address
+                </h4>
+                <p class="font-mulish font-medium text-base text-gray-500">
+                  153- Madhya Pradesh 452010
+                </p>
+              </div>
+
+              <div class="mb-4">
+                <h4
+                  class="text-xl lg:text-2xl font-cormorant-garamond text-neutral-600 font-bold tracking-widest mb-1"
+                >
+                  Call Me
+                </h4>
+                <p class="font-mulish font-medium text-base text-gray-500">
+                  <a
+                    href="tel:+91"
+                    class="hover:text-neutral-700 transition-colors duration-200"
+                  >
+                    +91
+                  </a>
+                </p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Instagram follow section -->
+      <section class="lg:max-w-[1300px] mx-auto px-4 mt-20 mb-20">
+        <div class="text-center">
+          <h2
+            class="font-cormorant-garamond text-2xl md:text-3xl tracking-widest text-neutral-700 uppercase mb-4"
+          >
+            Follow me on Instagram
+          </h2>
+          <p class="text-lg font-mulish italic text-gray-500">
+            <a
+              href="https://www.instagram.com/studio/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hover:text-neutral-700 transition-colors duration-200"
+            >
+              @_studio
+            </a>
+          </p>
+        </div>
+      </section>
+    </main>
+    <%- include('components/footer') %>
+  </body>
+  <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script>
+    $("#contact-form").on("submit", (e) => {
+      e.preventDefault();
+
+      // Get form values
+      let fullname = $("#fullname").val();
+      let email = $("#email").val();
+      let mobile = $("#mobile").val();
+      let service = $("#service").val();
+      let message = $("#message").val();
+
+      // Validation
+      if (!fullname || !email || !mobile || !service || !message) {
+        $("#errMsg").html(
+          '<div class="text-red-600 font-medium text-lg">Please enter all required inputs.</div>',
+        );
+        return;
+      } else if (mobile.length !== 10 || !/^\d+$/.test(mobile)) {
+        $("#errMsg").html(
+          '<div class="text-red-600 font-medium text-lg">Mobile No. should be 10 digits</div>',
+        );
+        return;
+      } else if (!isValidEmail(email)) {
+        $("#errMsg").html(
+          '<div class="text-red-600 font-medium text-lg">Please enter a valid email address</div>',
+        );
+        return;
+      }
+
+      // Submit form
+      $.ajax({
+        url: "/contact-form",
+        method: "POST",
+        data: {
+          fullname: fullname,
+          email: email,
+          mobile: mobile,
+          service: service,
+          message: message,
+        },
+        beforeSend: () => {
+          $("#submit-btn")
+            .html("Submitting...")
+            .removeClass("bg-theme1")
+            .addClass("bg-green-600");
+          $("#submit-btn").prop("disabled", true);
+        },
+        success: (data) => {
+          if (data.status == 200) {
+            $("#submit-btn")
+              .html("Submitted")
+              .removeClass("bg-green-600")
+              .addClass("bg-theme1");
+            $("#contact-form")[0].reset();
+            $("#errMsg").html("");
+            setTimeout(() => {
+              $("#submit-btn")
+                .html("Send")
+                .removeClass("bg-green-600")
+                .addClass("bg-theme1");
+              $("#submit-btn").prop("disabled", false);
+            }, 1000);
+            swal("Your Form Submitted Successfully!", "", "success");
+          } else {
+            $("#errMsg").html(
+              '<div class="text-red-600 font-medium text-sm">Something went wrong</div>',
+            );
+            $("#submit-btn")
+              .html("Send")
+              .removeClass("bg-green-600")
+              .addClass("bg-theme1");
+            $("#submit-btn").prop("disabled", false);
+          }
+        },
+        error: () => {
+          $("#errMsg").html(
+            '<div class="text-red-600 font-medium text-sm">Network error. Please try again.</div>',
+          );
+          $("#submit-btn")
+            .html("Send")
+            .removeClass("bg-green-600")
+            .addClass("bg-theme1");
+          $("#submit-btn").prop("disabled", false);
+        },
+      });
+    });
+
+    // Email validation function
+    function isValidEmail(email) {
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      return emailRegex.test(email);
+    }
+  </script>
+</html>

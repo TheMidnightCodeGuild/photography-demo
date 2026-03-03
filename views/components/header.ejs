@@ -1,0 +1,233 @@
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<header id="header"
+  class="fixed w-full  top-0 left-0 z-50 lg:flex hidden ease-in-out text-white transition-all duration-500">
+  <div class="lg:max-w-[1300px]  px-5 py-2.5 mx-auto flex flex-wrap flex-col md:flex-row items-center w-full transition-all duration-500">
+    <a href="/"><img class="w-[100px] lg:w-[100px]" src="/images/logo.png" alt="Logo" id="logoImage"></a>
+    <h1 class="text-black">Your logo</h1>
+
+    <nav id="navLinks" class="md:ml-auto flex flex-wrap items-center  text-[19px] justify-center font-cormorant-garamond font-bold text-white transition-all duration-500">
+       <a href="/" class="mr-4 py-1 px-3">Home</a>
+      <a href="/about-us" class="mr-4 py-1 px-3">About Us</a>
+      <a href="/Gallery" class="mr-4 py-1 px-3">Gallery</a>
+      <!-- Services dropdown -->
+      <div class="relative group mr-4">
+        <div class="py-1 px-3 inline-block">Services</div>
+        <div
+          class="absolute top-full left-0 mt-1 bg-white text-black rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 ease-in-out z-50 w-72">
+          <a href="/services/wedding-photography-videography"
+            class="block px-4 py-1 hover:text-theme2 font-cormorant-garamond font-semibold text-lg text-gray-700 italic transition">Wedding Photography & Videography</a>
+          <a href="/services/pre-wedding-shoot" class="block px-4 py-1 hover:text-theme2 font-cormorant-garamond font-semibold text-lg text-gray-700 italic transition">Pre-Wedding
+            Shoot</a>
+          <a href="/services/maternity-shoot" class="block px-4 py-1 hover:text-theme2 font-cormorant-garamond font-semibold text-lg text-gray-700 italic transition">Maternity Shoot</a>
+          <a href="/services/birthday-celebration-coverage"
+            class="block px-4 py-1 hover:text-theme2 font-cormorant-garamond font-semibold text-lg text-gray-700 italic transition">Birthday Celebration Coverage</a>
+          <a href="/services/personalized-song-video" class="block px-4 py-1 hover:text-theme2 font-cormorant-garamond font-semibold text-lg text-gray-700 italic transition">Personalized
+            Song Video</a>
+          <a href="/services/product-shoot" class="block px-4 py-1 hover:text-theme2 font-cormorant-garamond font-semibold text-lg text-gray-700 italic transition">Product Shoot</a>
+          <a href="/services/corporate-events" class="block px-4 py-1 hover:text-theme2 font-cormorant-garamond font-semibold text-lg text-gray-700 italic transition">Corporate Events</a>
+          <a href="/services/showroom-cafe-launch" class="block px-4 py-1 hover:text-theme2 font-cormorant-garamond font-semibold text-lg text-gray-700 italic transition">Showroom / Café
+            Launch</a>
+        </div>
+      </div>
+
+      <a href="/faqs" class="mr-12">FAQs</a>
+      <a href="/contact-us" class="bg-theme2 rounded-full flex items-center gap-x-2 text-white py-2.5 px-4 shadow-black/10  text-xl font-bold">
+        <span class="h-fit w-fit relative group">Contact Us</span>
+        <svg xmlns="http://www.w3.org/2000/svg"   viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon size-6 icon-tabler icons-tabler-outline icon-tabler-phone-call"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" /><path d="M15 7a2 2 0 0 1 2 2" /><path d="M15 3a6 6 0 0 1 6 6" /></svg>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<!-- Mobile header  -->
+<div class="z-50  text-gray-600 fixed left-0 right-0 lg:hidden top-0 body-font bg-white">
+  <div class="w-full font-extrabold text-black text-3xl mx-auto flex justify-between px-3 py-2 items-center">
+    <a href="/"><img class="w-[90px]" src="/images/logo.png" alt=" logo"> </a>
+
+    <!-- services start  -->
+    <div class="flex px-0 md:px-4 justify-end items-center w-full">
+      <div class=" flex justify-center">
+        <ul class="flex items-center">
+          <li class="toggleable mx-8">
+            <input type="checkbox" value="products" name="togglemenu" id="toggle-three"
+              class=" rotate_jq3 checkboxs sr-only peer">
+            <label for="toggle-three"
+              class="toggleble font-Poppins relative peer-checked:text-bb-blue text-black group flex text-base font-medium after:rounded-full duration-300">
+              <span>Services</span>
+              <svg class="svg_rotate_jq3 peer-checked:fill-bb-blue  duration-300  w-5 h-5 mt-1" width="30" height="30"
+                viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7.5 11.25L15 18.75L22.5 11.25" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </label>
+
+            <div role="toggle"
+              class="w-full mt-3 mega-menuProduct invisible transition-opacity duration-100 ease-in-out opacity-0  peer-checked:opacity-100 peer-checked:visible peer-checked:block max-h-[100vh] mb-16 sm:mb-0 drop-shadow-lg rounded-md absolute  left-[50%] text-left -translate-x-[50%]  ">
+              <div class="mx-auto rounded-none bg-white">
+                <!-- 1 -->
+                 <div class="border-b px-4">
+                  <a href="/services/wedding-photography-videography"
+                    class="hs-accordion-toggle group mb-1 inline-flex items-center font-Poppins justify-between text-base font-semibold gap-x-3 w-full text-start text-gray-800 rounded-lg transition pt-1">
+                    Wedding Photography & Videography
+                  </a>
+                </div>
+                <div class="border-b px-4">
+                  <a href="/services/pre-wedding-shoot"
+                    class="hs-accordion-toggle group mb-1 inline-flex items-center font-Poppins justify-between text-base font-semibold gap-x-3 w-full text-start text-gray-800 rounded-lg transition pt-1">
+                    Pre-Wedding Shoot
+                  </a>
+                </div>
+
+                <div class="border-b px-4">
+                  <a href="/services/maternity-shoot"
+                    class="hs-accordion-toggle group mb-1 inline-flex items-center font-Poppins justify-between text-base font-semibold gap-x-3 w-full text-start text-gray-800 rounded-lg transition pt-1">
+                    Maternity Shoot
+                  </a>
+                </div>
+                <div class="border-b px-4">
+                  <a href="/services/birthday-celebration-coverage"
+                    class="hs-accordion-toggle group mb-1 inline-flex items-center font-Poppins justify-between text-base font-semibold gap-x-3 w-full text-start text-gray-800 rounded-lg transition pt-1">
+                    Birthday Celebration Coverage
+                  </a>
+                </div>
+                <div class="border-b px-4">
+                  <a href="/services/personalized-song-video"
+                    class="hs-accordion-toggle group mb-1 inline-flex items-center font-Poppins justify-between text-base font-semibold gap-x-3 w-full text-start text-gray-800 rounded-lg transition pt-1">
+                    Personalized Song Video
+                  </a>
+                </div>
+                <div class="border-b px-4">
+                  <a href="/services/product-shoot"
+                    class="hs-accordion-toggle group mb-1 inline-flex items-center font-Poppins justify-between text-base font-semibold gap-x-3 w-full text-start text-gray-800 rounded-lg transition pt-1">
+                    Product Shoot
+                  </a>
+                </div>
+                <div class="border-b px-4">
+                  <a href="/services/corporate-events"
+                    class="hs-accordion-toggle group mb-1 inline-flex items-center font-Poppins justify-between text-base font-semibold gap-x-3 w-full text-start text-gray-800 rounded-lg transition pt-1">
+                    Corporate Events
+                  </a>
+                </div>
+                <div class="border-b pb-1 px-4">
+                  <a href="/services/showroom-cafe-launch"
+                    class="hs-accordion-toggle group mb-1 inline-flex items-center font-Poppins justify-between text-base font-semibold gap-x-3 w-full text-start text-gray-800 rounded-lg transition pt-1">
+                    Showroom / Cafe Launch
+                  </a>
+                </div>
+              </div>
+            </div>
+      </div>
+    </div>
+    <!-- services end  -->
+
+    <div role="button" onclick="toggleOverlay()" class="text-black ml-auto p-1.5 rounded-full w-fit bg-vijay-1/30">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+        class="w-6 text-vijay-1 h-6">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25H12" />
+      </svg>
+
+    </div>
+  </div>
+</div>
+<div style="display:none;" class="side-overlay top-0 fixed z-50  bottom-0 left-0 right-0 shadow-slate-600 flex-row">
+  <div id="sidenavExample"
+    class="real absolute left-0 -translate-x-72 transition-all top-0 bottom-0 w-72 z-50 bg-white">
+    <ul class="flex flex-col w-full font-mulish p-4 list-none relative">
+      <li>
+        <a href="\" aria-label="Home Page"
+          class="flex items-center py-2 gap-2 border-b cursor-pointer border-vijay-1/30">
+          <img class=" h-[65px]" src="/images/logo.png" alt=" Logo">
+        </a>
+      </li>
+
+      <li>
+        <a href="/" class="flex items-center px-2 py-3 text-black mt-2  mr-5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon icon-tabler text-theme1 icons-tabler-filled icon-tabler-circle-arrow-right"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 2l.324 .005a10 10 0 1 1 -.648 0l.324 -.005zm.613 5.21a1 1 0 0 0 -1.32 1.497l2.291 2.293h-5.584l-.117 .007a1 1 0 0 0 .117 1.993h5.584l-2.291 2.293l-.083 .094a1 1 0 0 0 1.497 1.32l4 -4l.073 -.082l.064 -.089l.062 -.113l.044 -.11l.03 -.112l.017 -.126l.003 -.075l-.007 -.118l-.029 -.148l-.035 -.105l-.054 -.113l-.071 -.111a1.008 1.008 0 0 0 -.097 -.112l-4 -4z" /></svg>
+          <span class="ml-4 font-medium font-montserrat text-base  text-black">Home</span>
+        </a>
+      </li>
+      <li>
+        <a href="/about-us" class="flex items-center  text-black px-2 py-3 mt-2  mr-5">
+         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon icon-tabler text-theme1 icons-tabler-filled icon-tabler-circle-arrow-right"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 2l.324 .005a10 10 0 1 1 -.648 0l.324 -.005zm.613 5.21a1 1 0 0 0 -1.32 1.497l2.291 2.293h-5.584l-.117 .007a1 1 0 0 0 .117 1.993h5.584l-2.291 2.293l-.083 .094a1 1 0 0 0 1.497 1.32l4 -4l.073 -.082l.064 -.089l.062 -.113l.044 -.11l.03 -.112l.017 -.126l.003 -.075l-.007 -.118l-.029 -.148l-.035 -.105l-.054 -.113l-.071 -.111a1.008 1.008 0 0 0 -.097 -.112l-4 -4z" /></svg>
+          <span class="ml-4 font-medium font-montserrat text-base  text-black">About us</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="/gallery" class="flex items-center text-black px-2 py-3 mt-2  mr-5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon icon-tabler text-theme1 icons-tabler-filled icon-tabler-circle-arrow-right"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 2l.324 .005a10 10 0 1 1 -.648 0l.324 -.005zm.613 5.21a1 1 0 0 0 -1.32 1.497l2.291 2.293h-5.584l-.117 .007a1 1 0 0 0 .117 1.993h5.584l-2.291 2.293l-.083 .094a1 1 0 0 0 1.497 1.32l4 -4l.073 -.082l.064 -.089l.062 -.113l.044 -.11l.03 -.112l.017 -.126l.003 -.075l-.007 -.118l-.029 -.148l-.035 -.105l-.054 -.113l-.071 -.111a1.008 1.008 0 0 0 -.097 -.112l-4 -4z" /></svg>
+          <span class="ml-4 font-medium font-montserrat text-base  text-black">Gallery</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="/faqs" class="flex items-center text-black px-2 py-3 mt-2  mr-5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon icon-tabler text-theme1 icons-tabler-filled icon-tabler-circle-arrow-right"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 2l.324 .005a10 10 0 1 1 -.648 0l.324 -.005zm.613 5.21a1 1 0 0 0 -1.32 1.497l2.291 2.293h-5.584l-.117 .007a1 1 0 0 0 .117 1.993h5.584l-2.291 2.293l-.083 .094a1 1 0 0 0 1.497 1.32l4 -4l.073 -.082l.064 -.089l.062 -.113l.044 -.11l.03 -.112l.017 -.126l.003 -.075l-.007 -.118l-.029 -.148l-.035 -.105l-.054 -.113l-.071 -.111a1.008 1.008 0 0 0 -.097 -.112l-4 -4z" /></svg>
+          <span class="ml-4 font-medium font-montserrat text-base  text-black">FAQS</span>
+        </a>
+      </li>
+      <li>
+        <a href="/contact-us" class="flex items-center text-black px-2 py-3 mt-2  mr-5">
+         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon icon-tabler text-theme1 icons-tabler-filled icon-tabler-circle-arrow-right"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 2l.324 .005a10 10 0 1 1 -.648 0l.324 -.005zm.613 5.21a1 1 0 0 0 -1.32 1.497l2.291 2.293h-5.584l-.117 .007a1 1 0 0 0 .117 1.993h5.584l-2.291 2.293l-.083 .094a1 1 0 0 0 1.497 1.32l4 -4l.073 -.082l.064 -.089l.062 -.113l.044 -.11l.03 -.112l.017 -.126l.003 -.075l-.007 -.118l-.029 -.148l-.035 -.105l-.054 -.113l-.071 -.111a1.008 1.008 0 0 0 -.097 -.112l-4 -4z" /></svg>
+          <span class="ml-4 font-medium font-montserrat text-base  text-black">Contact Us</span>
+        </a>
+      </li>
+
+    </ul>
+  </div>
+  <div onclick="toggleOverlay()" class="virtual bg-gray-700/20 backdrop-blur-sm w-full absolute right-0 top-0 bottom-0">
+  </div>
+</div>
+
+<!-- <script>
+  window.addEventListener('scroll', function() {
+    const header = document.getElementById('header');
+    if (window.scrollY > 200) {
+      header.classList.add('bg-white', 'shadow-md', 'text-gray-900');
+      header.classList.remove('text-white');
+    } else {
+      header.classList.remove('bg-white', 'shadow-md', 'text-gray-900');
+      header.classList.add('text-white');
+    }
+  });
+</script> -->
+<script>
+  const header = document.getElementById("header");
+  const navLinks = document.getElementById("navLinks");
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 200) {
+      header.classList.add("bg-white", "shadow-md");
+      navLinks.classList.remove("text-white");
+      navLinks.classList.add("text-theme3");
+    } else {
+      header.classList.remove("bg-white", "shadow-md");
+      navLinks.classList.add("text-white");
+      navLinks.classList.remove("text-theme3");
+    }
+  });
+</script>
+
+<!-- mobile header  -->
+<script>
+  function toggleOverlay() {
+    var real = $('.side-overlay').find('.real');
+    var virtual = $('.side-overlay').find('.virtual');
+    if (real.hasClass('-translate-x-72')) {
+      $('.side-overlay').fadeIn(0);
+      virtual.fadeIn(100);
+      real.removeClass('-translate-x-72');
+      // real.removeClass('hidden');
+      $('body').css('overflow', 'hidden');
+    } else {
+      virtual.fadeOut(100);
+      real.addClass('-translate-x-72');
+      // real.addClass('block');
+      $('.side-overlay').fadeOut(150);
+      $('body').css('overflow', 'auto');
+    }
+  }
+
+  //<!-- ajax of login otp -->
+
+</script>

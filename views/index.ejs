@@ -1,0 +1,2414 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title></title>
+    <meta name="description" content="" />
+    <link rel="icon" href="/images/favicon.png" type="image/png" />
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
+    />
+    <!-- Tailwind CSS -->
+    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+    <style>
+      @keyframes shimmer {
+        0% {
+          background-position: -400px 0;
+        }
+        100% {
+          background-position: 400px 0;
+        }
+      }
+      .animate-shimmer {
+        animation: shimmer 1.5s infinite linear;
+      }
+    </style>
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Font Awesome for Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+
+  <body class="font-mulish">
+    <%- include('components/header') %>
+    <!-- ONE hero section below it -->
+    <section class="relative w-full overflow-hidden bg-theme2/10">
+      <video
+        class="w-full h-auto mt-14 md:mt-0 lg:h-[100vh] object-contain md:object-cover"
+        src="/images/banner-video.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+        poster="/images/banner-poster.jpg"
+      ></video>
+      <!-- Gradient layer (no pointer events so video controls remain accessible) -->
+    </section>
+
+    <div class="bg-white py-6 lg:py-24">
+      <div class="mx-auto lg:max-w-[1100px] px-4 md:px-8">
+        <h2
+          class="mb-4 text-center text-4xl font-semibold font-cormorant-garamond text-theme3 italic md:mb-4 lg:text-5xl"
+        >
+          Framing <span class="text-theme2">Emotions</span> Into Art
+        </h2>
+        <p
+          class="mx-auto font-cormorant-garamond text-center font-medium text-gray-600 italic text-lg lg:text-2xl"
+        >
+          At , we believe your story is one of a kind—and it deserves to be
+          remembered just the way it feels. For us, photography is not about
+          cameras and lenses, but about people, emotions, and the little moments
+          that mean the most to you. Whether it’s the laughter at a wedding, the
+          warmth of a family gathering, or the quiet joy of a personal
+          milestone, we aim to capture it in its purest form. Every picture we
+          create is a piece of your journey— crafted with love, care, and
+          attention to detail—so you can relive those memories again and again.
+        </p>
+        <a href="/contact-us">
+          <button
+            class="flex mx-auto mt-6 text-white bg-theme3 border-0 py-4 px-8 font-medium rounded-full font-mulish text-lg"
+          >
+            Contact Now
+          </button></a
+        >
+      </div>
+    </div>
+
+    <section class="text-gray-600 bg-rose-50 body-font">
+      <div
+        class="lg:max-w-[1300px] mx-auto flex px-5 py-20 md:flex-row flex-col items-center"
+      >
+        <div
+          class="lg:flex-grow md:w-1/2 lg:pr-24 md:pr-16 flex flex-col md:items-start md:text-left mb-16 md:mb-0 items-center text-center"
+        >
+          <h1
+            class="title-font lg:text-5xl text-4xl font-cormorant-garamond font-semibold mb-4 text-theme3"
+          >
+            Timeless Stories, <br />
+            <span class="italic text-theme1 font-medium">Cinematic Frames</span>
+          </h1>
+          <p class="mb-2 font-light text-lg">
+            We don’t just record weddings—we create experiences. At , every
+            frame is an expression of love, emotion, and artistry. From the
+            stolen glances to the grand celebrations, we capture every detail
+            with cinematic precision and heartfelt storytelling, so your most
+            precious day feels as magical in film as it did in the moment.
+          </p>
+          <p class="mb-8 font-light text-lg">
+            Our passion lies in transforming fleeting emotions into timeless
+            memories. With a perfect blend of creativity, elegance, and
+            authenticity, we craft visuals that speak your story — not just how
+            it looked, but how it truly felt. Because at , your wedding isn’t
+            just a day to remember — it’s a story to relive forever.
+          </p>
+          <div class="flex justify-center">
+            <a
+              href="/about-us"
+              class="inline-flex text-white bg-theme2 border-0 py-3 px-6 rounded-full text-lg"
+              >Know More</a
+            >
+            <a
+              href="/contact-us"
+              class="ml-4 inline-flex text-gray-700 bg-gray-100 border py-3 px-6 focus:outline-none rounded-full border-gray-300 text-lg"
+              >Contact Now</a
+            >
+          </div>
+        </div>
+        <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6">
+          <img
+            class="object-cover object-center rounded"
+            alt="hero"
+            src="https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-8.png"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="lg:py-16 py-10 relative bg-theme1">
+      <div class="w-full lg:max-w-[1300px] px-5 mx-auto">
+        <div class="flex flex-col text-center w-full mb-10">
+          <h1
+            class="lg:text-5xl text-3xl font-semibold font-cormorant-garamond title-font text-theme4"
+          >
+            Crafted Experiences
+          </h1>
+        </div>
+        <div class="swiper-container swiper productRage overflow-hidden">
+          <div class="swiper-wrapper pb-16">
+            <div class="swiper-slide flex justify-center">
+              <a
+                href="/services/pre-wedding-shoot"
+                class="flex items-center flex-col gap-8 w-full group"
+              >
+                <div class="block">
+                  <img
+                    class="rounded-xl object-cover h-[400px] lg:h-[600px]"
+                    src="/images/services.png"
+                    alt="Pre-Wedding Shoot"
+                  />
+                </div>
+                <div
+                  class="flex items-center justify-between max-w-[406px] lg:max-w-full w-full lg:px-0"
+                >
+                  <div class="block">
+                    <h4
+                      class="text-lg font-mulish font-semibold text-theme4 mb-1"
+                    >
+                      Pre-Wedding Shoot
+                    </h4>
+                  </div>
+                  <span
+                    class="border border-theme2 py-2 px-3.5 rounded-full transition-all duration-300 group-hover:bg-theme2"
+                  >
+                    <svg
+                      class="stroke-theme2 transition-all duration-300 group-hover:stroke-white"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="17"
+                      height="16"
+                      viewBox="0 0 17 16"
+                      fill="none"
+                    >
+                      <path
+                        d="M9.62553 4L13.6664 8.0409M13.6664 8.0409L9.62553 12.0818M13.6664 8.0409L1.6665 8.0409"
+                        stroke=""
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </span>
+                </div>
+              </a>
+            </div>
+            <div class="swiper-slide flex justify-center">
+              <a
+                href="/services/wedding-photography-videography"
+                class="group flex items-center flex-col gap-8 w-full"
+              >
+                <div class="block">
+                  <img
+                    class="rounded-xl object-cover h-[400px] lg:h-[600px]"
+                    src="/images/service-7.png"
+                    alt="Wedding Photography & Videography"
+                  />
+                </div>
+                <div
+                  class="flex items-center justify-between max-w-[406px] lg:max-w-full w-full lg:px-0"
+                >
+                  <div class="block">
+                    <h4
+                      class="text-lg font-mulish font-semibold text-theme4 mb-1"
+                    >
+                      Wedding Photography & Videography
+                    </h4>
+                  </div>
+                  <span
+                    class="border border-theme2 py-2 px-3.5 rounded-full transition-all duration-300 group-hover:bg-theme2"
+                  >
+                    <svg
+                      class="stroke-theme2 transition-all duration-300 group-hover:stroke-white"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="17"
+                      height="16"
+                      viewBox="0 0 17 16"
+                      fill="none"
+                    >
+                      <path
+                        d="M9.62553 4L13.6664 8.0409M13.6664 8.0409L9.62553 12.0818M13.6664 8.0409L1.6665 8.0409"
+                        stroke=""
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </span>
+                </div>
+              </a>
+            </div>
+            <div class="swiper-slide flex justify-center">
+              <a
+                href="/services/maternity-shoot"
+                class="group flex items-center flex-col gap-8 w-full md:w-1/2 mx-auto md:col-span-2 lg:col-span-1 lg:w-full"
+              >
+                <div class="block">
+                  <img
+                    class="rounded-xl object-cover h-[400px] lg:h-[600px]"
+                    src="https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-8.png"
+                    alt="Maternity Shoot"
+                  />
+                </div>
+                <div
+                  class="flex items-center justify-between max-w-[406px] lg:max-w-full w-full lg:px-0"
+                >
+                  <div class="block">
+                    <h4
+                      class="text-lg font-mulish font-semibold text-theme4 mb-1"
+                    >
+                      Maternity Shoot
+                    </h4>
+                  </div>
+                  <span
+                    class="border border-theme2 py-2 px-3.5 rounded-full transition-all duration-300 group-hover:bg-theme2"
+                  >
+                    <svg
+                      class="stroke-theme2 transition-all duration-300 group-hover:stroke-white"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="17"
+                      height="16"
+                      viewBox="0 0 17 16"
+                      fill="none"
+                    >
+                      <path
+                        d="M9.62553 4L13.6664 8.0409M13.6664 8.0409L9.62553 12.0818M13.6664 8.0409L1.6665 8.0409"
+                        stroke=""
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </span>
+                </div>
+              </a>
+            </div>
+            <div class="swiper-slide flex justify-center">
+              <a
+                href="/services/birthday-celebration-coverage"
+                class="group flex items-center flex-col gap-8 w-full md:w-1/2 mx-auto md:col-span-2 lg:col-span-1 lg:w-full"
+              >
+                <div class="block">
+                  <img
+                    class="rounded-xl object-cover h-[400px] lg:h-[600px]"
+                    src="https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-8.png"
+                    alt="Birthday Celebration Coverage"
+                  />
+                </div>
+                <div
+                  class="flex items-center justify-between max-w-[406px] lg:max-w-full w-full lg:px-0"
+                >
+                  <div class="block">
+                    <h4
+                      class="text-lg font-mulish font-semibold text-theme4 mb-1"
+                    >
+                      Birthday Celebration Coverage
+                    </h4>
+                  </div>
+                  <span
+                    class="border border-theme2 py-2 px-3.5 rounded-full transition-all duration-300 group-hover:bg-theme2"
+                  >
+                    <svg
+                      class="stroke-theme2 transition-all duration-300 group-hover:stroke-white"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="17"
+                      height="16"
+                      viewBox="0 0 17 16"
+                      fill="none"
+                    >
+                      <path
+                        d="M9.62553 4L13.6664 8.0409M13.6664 8.0409L9.62553 12.0818M13.6664 8.0409L1.6665 8.0409"
+                        stroke=""
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </span>
+                </div>
+              </a>
+            </div>
+            <div class="swiper-slide flex justify-center">
+              <a
+                href="/services/personalized-song-video"
+                class="group flex items-center flex-col gap-8 w-full md:w-1/2 mx-auto md:col-span-2 lg:col-span-1 lg:w-full"
+              >
+                <div class="block">
+                  <img
+                    class="rounded-xl object-cover h-[400px] lg:h-[600px]"
+                    src="https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-8.png"
+                    alt="Personalized Song Video"
+                  />
+                </div>
+                <div
+                  class="flex items-center justify-between max-w-[406px] lg:max-w-full w-full lg:px-0"
+                >
+                  <div class="block">
+                    <h4
+                      class="text-lg font-mulish font-semibold text-theme4 mb-1"
+                    >
+                      Personalized Song Video
+                    </h4>
+                  </div>
+                  <span
+                    class="border border-theme2 py-2 px-3.5 rounded-full transition-all duration-300 group-hover:bg-theme2"
+                  >
+                    <svg
+                      class="stroke-theme2 transition-all duration-300 group-hover:stroke-white"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="17"
+                      height="16"
+                      viewBox="0 0 17 16"
+                      fill="none"
+                    >
+                      <path
+                        d="M9.62553 4L13.6664 8.0409M13.6664 8.0409L9.62553 12.0818M13.6664 8.0409L1.6665 8.0409"
+                        stroke=""
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </span>
+                </div>
+              </a>
+            </div>
+            <div class="swiper-slide flex justify-center">
+              <a
+                href="/services/product-shoot"
+                class="group flex items-center flex-col gap-8 w-full md:w-1/2 mx-auto md:col-span-2 lg:col-span-1 lg:w-full"
+              >
+                <div class="block">
+                  <img
+                    class="rounded-xl object-cover h-[400px] lg:h-[600px]"
+                    src="https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-8.png"
+                    alt="Product Shoot"
+                  />
+                </div>
+                <div
+                  class="flex items-center justify-between max-w-[406px] lg:max-w-full w-full lg:px-0"
+                >
+                  <div class="block">
+                    <h4
+                      class="text-lg font-mulish font-semibold text-theme4 mb-1"
+                    >
+                      Product Shoot
+                    </h4>
+                  </div>
+                  <span
+                    class="border border-theme2 py-2 px-3.5 rounded-full transition-all duration-300 group-hover:bg-theme2"
+                  >
+                    <svg
+                      class="stroke-theme2 transition-all duration-300 group-hover:stroke-white"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="17"
+                      height="16"
+                      viewBox="0 0 17 16"
+                      fill="none"
+                    >
+                      <path
+                        d="M9.62553 4L13.6664 8.0409M13.6664 8.0409L9.62553 12.0818M13.6664 8.0409L1.6665 8.0409"
+                        stroke=""
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </span>
+                </div>
+              </a>
+            </div>
+            <div class="swiper-slide flex justify-center">
+              <a
+                href="/services/corporate-events"
+                class="group flex items-center flex-col gap-8 w-full md:w-1/2 mx-auto md:col-span-2 lg:col-span-1 lg:w-full"
+              >
+                <div class="block">
+                  <img
+                    class="rounded-xl object-cover h-[400px] lg:h-[600px]"
+                    src="https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-8.png"
+                    alt="Corporate Events"
+                  />
+                </div>
+                <div
+                  class="flex items-center justify-between max-w-[406px] lg:max-w-full w-full lg:px-0"
+                >
+                  <div class="block">
+                    <h4
+                      class="text-lg font-mulish font-semibold text-theme4 mb-1"
+                    >
+                      Corporate Events
+                    </h4>
+                  </div>
+                  <span
+                    class="border border-theme2 py-2 px-3.5 rounded-full transition-all duration-300 group-hover:bg-theme2"
+                  >
+                    <svg
+                      class="stroke-theme2 transition-all duration-300 group-hover:stroke-white"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="17"
+                      height="16"
+                      viewBox="0 0 17 16"
+                      fill="none"
+                    >
+                      <path
+                        d="M9.62553 4L13.6664 8.0409M13.6664 8.0409L9.62553 12.0818M13.6664 8.0409L1.6665 8.0409"
+                        stroke=""
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </span>
+                </div>
+              </a>
+            </div>
+            <div class="swiper-slide flex justify-center">
+              <a
+                href="/services/showroom-cafe-launch"
+                class="group flex items-center flex-col gap-8 w-full md:w-1/2 mx-auto md:col-span-2 lg:col-span-1 lg:w-full"
+              >
+                <div class="block">
+                  <img
+                    class="rounded-xl object-cover h-[400px] lg:h-[600px]"
+                    src="https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-8.png"
+                    alt="Showroom / Cafe Launch"
+                  />
+                </div>
+                <div
+                  class="flex items-center justify-between max-w-[406px] lg:max-w-full w-full lg:px-0"
+                >
+                  <div class="block">
+                    <h4
+                      class="text-lg font-mulish font-semibold text-theme4 mb-1"
+                    >
+                      Showroom / Cafe Launch
+                    </h4>
+                  </div>
+                  <span
+                    class="border border-theme2 py-2 px-3.5 rounded-full transition-all duration-300 group-hover:bg-theme2"
+                  >
+                    <svg
+                      class="stroke-theme2 transition-all duration-300 group-hover:stroke-white"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="17"
+                      height="16"
+                      viewBox="0 0 17 16"
+                      fill="none"
+                    >
+                      <path
+                        d="M9.62553 4L13.6664 8.0409M13.6664 8.0409L9.62553 12.0818M13.6664 8.0409L1.6665 8.0409"
+                        stroke=""
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </span>
+                </div>
+              </a>
+            </div>
+          </div>
+          <!-- Pagination -->
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-16 bg-white">
+      <div class="lg:max-w-[1300px] mx-auto px-6">
+        <div class="text-center mb-10">
+          <h2
+            class="text-3xl lg:text-4xl font-cormorant-garamond font-bold text-theme3 mb-2"
+          >
+            Where Emotions Meet Art
+          </h2>
+          <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+            We believe in capturing the raw, candid moments that make your story
+            unique.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="p-6">
+            <div class="flex items-start justify-start mb-3">
+              <img
+                class="w-[55px]"
+                src="/images/why-1.svg"
+                alt="Candid Moments"
+              />
+            </div>
+            <h3
+              class="text-2xl font-bold text-gray-800 mb-2.5 font-cormorant-garamond"
+            >
+              Candid Moments
+            </h3>
+            <p class="text-gray-700 font-mulish italic text-base">
+              We capture emotions as they unfold—real smiles, happy tears, and
+              spontaneous laughter—creating timeless memories that reflect your
+              true essence, not just posed perfection.
+            </p>
+          </div>
+          <div class="p-6">
+            <div class="flex items-start justify-start mb-3">
+              <img
+                class="w-[55px]"
+                src="/images/why-2.svg"
+                alt="Cinematic Vision"
+              />
+            </div>
+            <h3
+              class="text-2xl font-bold text-gray-800 mb-2.5 font-cormorant-garamond"
+            >
+              Cinematic Vision
+            </h3>
+            <p class="text-gray-700 font-mulish italic text-base">
+              Every frame feels like a scene from a film—crafted with emotion,
+              storytelling, and artistry to turn your wedding into a cinematic
+              masterpiece that you’ll cherish forever.
+            </p>
+          </div>
+          <div class="p-6">
+            <div class="flex items-start justify-start mb-3">
+              <img
+                class="w-[55px]"
+                src="/images/why-3.svg"
+                alt="Creative Storytelling"
+              />
+            </div>
+            <h3
+              class="text-2xl font-bold text-gray-800 mb-2.5 font-cormorant-garamond"
+            >
+              Creative Storytelling
+            </h3>
+            <p class="text-gray-700 font-mulish italic text-base">
+              We weave your journey into visual art, blending light, color, and
+              emotion to narrate stories that speak louder than words and linger
+              long after the celebration ends.
+            </p>
+          </div>
+          <div class="p-6">
+            <div class="flex items-start justify-start mb-3">
+              <img
+                class="w-[55px]"
+                src="/images/why-4.svg"
+                alt="Drone Perspectives"
+              />
+            </div>
+            <h3
+              class="text-2xl font-bold text-gray-800 mb-2.5 font-cormorant-garamond"
+            >
+              Drone Perspectives
+            </h3>
+            <p class="text-gray-700 font-mulish italic text-base">
+              Experience your moments from a breathtaking aerial view. Our drone
+              shots add a cinematic touch, capturing grandeur and emotion from
+              angles unseen by the naked eye.
+            </p>
+          </div>
+          <div class="p-6">
+            <div class="flex items-start justify-start mb-3">
+              <img
+                class="w-[55px]"
+                src="/images/why-5.svg"
+                alt="Artistic Editing"
+              />
+            </div>
+            <h3
+              class="text-2xl font-bold text-gray-800 mb-2.5 font-cormorant-garamond"
+            >
+              Artistic Editing
+            </h3>
+            <p class="text-gray-700 font-mulish italic text-base">
+              Every photo is carefully refined to perfection—balancing warmth,
+              tone, and texture to enhance the emotion while keeping your story
+              raw, real, and visually stunning.
+            </p>
+          </div>
+          <div class="p-6">
+            <div class="flex items-start justify-start mb-3">
+              <img
+                class="w-[55px]"
+                src="/images/why-6.svg"
+                alt="Personalized Experience"
+              />
+            </div>
+            <h3
+              class="text-2xl font-bold text-gray-800 mb-2.5 font-cormorant-garamond"
+            >
+              Personalized Experience
+            </h3>
+            <p class="text-gray-700 font-mulish italic text-base">
+              From the first click to the final frame, every project is
+              personalized to match your story, style, and emotion—because your
+              memories deserve to be truly one of a kind.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <!-- <section id="services" class="py-16 bg-gradient-to-br from-amber-50 to-rose-50">
+        <div class="lg:max-w-[1300px] mx-auto px-6">
+            <div class="text-center mb-10" aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 font-cormorant-garamond">Our Services</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">Comprehensive photography services for all your special moments</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white rounded-xl shadow-md overflow-hidden group" aos="zoom-in">
+                    <div class="h-48 overflow-hidden">
+                        <img src="/images/services.png" 
+                             alt="Wedding Photography" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Wedding Photography</h3>
+                        <p class="text-gray-600 mb-4">Capturing the magic and emotions of your special day with artistic vision.</p>
+                        <a href="#" class="text-theme2 font-medium flex items-center">
+                            Learn More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-md overflow-hidden group" aos="zoom-in" aos-delay="200">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                             alt="Pre-Wedding Photography" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Pre-Wedding Shoots</h3>
+                        <p class="text-gray-600 mb-4">Romantic and creative sessions that capture the essence of your relationship.</p>
+                        <a href="#" class="text-theme2 font-medium flex items-center">
+                            Learn More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-md overflow-hidden group" aos="zoom-in" aos-delay="300">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                             alt="Maternity Photography" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Maternity Photography</h3>
+                        <p class="text-gray-600 mb-4">Celebrating the beautiful journey of motherhood with tender, artistic photos.</p>
+                        <a href="#" class="text-theme2 font-medium flex items-center">
+                            Learn More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-md overflow-hidden group" aos="zoom-in" aos-delay="400">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                             alt="Event Photography" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Event Photography</h3>
+                        <p class="text-gray-600 mb-4">Professional coverage for corporate events, parties, and special occasions.</p>
+                        <a href="#" class="text-theme2 font-medium flex items-center">
+                            Learn More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <section class="py-10 lg:py-16 bg-rose-50 mt-5">
+      <div class="mx-auto max-w-7xl px-4">
+        <div>
+          <!-- <span class="text-sm text-gray-500 font-medium text-center block mb-2">TESTIMONIAL</span> -->
+          <h2
+            class="mb-7 font-cormorant-garamond lg:mb-10 text-center text-4xl font-semibold text-theme3 lg:text-5xl"
+          >
+            Testimonial
+          </h2>
+          <!-- <h2 class="text-4xl text-center font-bold text-gray-900 ">What our happy user says!</h2> -->
+        </div>
+        <!--Slider wrapper-->
+
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper w-max pb-16">
+            <!-- 1 -->
+            <div class="swiper-slide">
+              <div
+                class="group bg-white border border-solid border-theme2/20 rounded-xl p-5 transition-all duration-500 w-full mx-auto hover:shadow-sm slide_active:border-indigo-600"
+              >
+                <div>
+                  <h3
+                    class="font-semibold text-xl lg:text-2xl mb-2 font-cormorant-garamond"
+                  >
+                    Pre-Wedding
+                  </h3>
+                  <p
+                    class="text-base text-gray-600 leading-6 italic font-mulish transition-all duration-500 pb-2 group-hover:text-gray-800 slide_active:text-gray-800"
+                  >
+                    We had the best time shooting with . Captured our love just
+                    like how we feel it. All the pictures turned out so
+                    beautiful and natural.
+                  </p>
+                  <div class="flex space-x-1 mb-4">
+                    <!-- 4 full stars -->
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <!-- Empty star -->
+                    <svg
+                      class="w-6 h-6 text-gray-300"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                  </div>
+                </div>
+                <div
+                  class="flex items-center gap-5 border-t border-solid border-gray-200 pt-3"
+                >
+                  <div class="block">
+                    <h5
+                      class="text-gray-900 font-medium transition-all duration-500 mb-1"
+                    >
+                      RIYA & JAY
+                    </h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="swiper-slide">
+              <div
+                class="group bg-white border border-solid border-theme2/20 rounded-xl p-5 transition-all duration-500 w-full mx-auto hover:shadow-sm slide_active:border-indigo-600"
+              >
+                <div>
+                  <h3
+                    class="font-semibold text-xl lg:text-2xl mb-2 font-cormorant-garamond"
+                  >
+                    Wedding
+                  </h3>
+                  <p
+                    class="text-base text-gray-600 leading-6 italic font-mulish transition-all duration-500 pb-2 group-hover:text-gray-800 slide_active:text-gray-800"
+                  >
+                    Honestly, the photos made us cry. Every picture looked so
+                    real. The team felt like friends more than photographers.
+                    They just got us, and it shows in every picture.
+                  </p>
+                  <div class="flex space-x-1 mb-4">
+                    <!-- 4 full stars -->
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <!-- Half star -->
+                    <svg
+                      class="w-[23px] text-yellow-400"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                    >
+                      <defs>
+                        <linearGradient id="half">
+                          <stop offset="50%" stop-color="currentColor" />
+                          <stop offset="50%" stop-color="lightgray" />
+                        </linearGradient>
+                      </defs>
+                      <path
+                        fill="url(#half)"
+                        d="M12 .587l3.668 7.431 8.2 1.192-5.934 
+                            5.782 1.402 8.173L12 18.896l-7.336 
+                            3.852 1.402-8.173L.132 9.21l8.2-1.192z"
+                      />
+                    </svg>
+                  </div>
+                </div>
+                <div
+                  class="flex items-center gap-5 border-t border-solid border-gray-200 pt-3"
+                >
+                  <div class="block">
+                    <h5
+                      class="text-gray-900 font-medium transition-all duration-500 mb-1"
+                    >
+                      kalpana & Kunal
+                    </h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="swiper-slide">
+              <div
+                class="group bg-white border border-solid border-theme2/20 rounded-xl p-5 transition-all duration-500 w-full mx-auto hover:shadow-sm slide_active:border-indigo-600"
+              >
+                <div>
+                  <h3
+                    class="font-semibold text-xl lg:text-2xl mb-2 font-cormorant-garamond"
+                  >
+                    Maternity
+                  </h3>
+                  <p
+                    class="text-base text-gray-600 leading-6 italic font-mulish transition-all duration-500 pb-2 group-hover:text-gray-800 slide_active:text-gray-800"
+                  >
+                    This shoot was so special for us. I got a little sick, but
+                    they made me feel so comfortable. The photos came out
+                    amazinggg. So glad we did this with .
+                  </p>
+                  <div class="flex items-center mb-4">
+                    <div class="text-amber-400 text-xl">
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="flex items-center gap-5 border-t border-solid border-gray-200 pt-3"
+                >
+                  <div class="block">
+                    <h5
+                      class="text-gray-900 font-medium transition-all duration-500 mb-1"
+                    >
+                      Aakash & Parul
+                    </h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4 -->
+            <div class="swiper-slide">
+              <div
+                class="group bg-white border border-solid border-theme2/20 rounded-xl p-5 transition-all duration-500 w-full mx-auto hover:shadow-sm slide_active:border-indigo-600"
+              >
+                <div>
+                  <h3
+                    class="font-semibold text-xl lg:text-2xl mb-2 font-cormorant-garamond"
+                  >
+                    Wedding
+                  </h3>
+                  <p
+                    class="text-base text-gray-600 leading-6 italic font-mulish transition-all duration-500 pb-2 group-hover:text-gray-800 slide_active:text-gray-800"
+                  >
+                    The team was so chill and easy to work with. They didn’t
+                    make us pose weirdly or anything. Just clicked naturally and
+                    somehow made everyone look amazing!
+                  </p>
+                  <div class="flex space-x-1 mb-4">
+                    <!-- 4 full stars -->
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <!-- Empty star -->
+                    <svg
+                      class="w-6 h-6 text-gray-300"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                  </div>
+                </div>
+                <div
+                  class="flex items-center gap-5 border-t border-solid border-gray-200 pt-3"
+                >
+                  <div class="block">
+                    <h5
+                      class="text-gray-900 font-medium transition-all duration-500 mb-1"
+                    >
+                      MAYANK AND SUBHISHI
+                    </h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 5 -->
+            <div class="swiper-slide">
+              <div
+                class="group bg-white border border-solid border-theme2/20 rounded-xl p-5 transition-all duration-500 w-full mx-auto hover:shadow-sm slide_active:border-indigo-600"
+              >
+                <div>
+                  <h3
+                    class="font-semibold text-xl lg:text-2xl mb-2 font-cormorant-garamond"
+                  >
+                    Wedding
+                  </h3>
+                  <p
+                    class="text-base text-gray-600 italic leading-6 font-mulish transition-all duration-500 pb-8 group-hover:text-gray-800 slide_active:text-gray-800"
+                  >
+                    When I first saw our wedding photos, I cried. They captured
+                    everything — my mom’s tears, our silly dance moments — every
+                    emotion perfectly. Absolutely loved their amazing work!
+                  </p>
+                  <div class="flex space-x-1 mb-4">
+                    <!-- 4 full stars -->
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <!-- Half star -->
+                    <svg
+                      class="w-[23px] text-yellow-400"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                    >
+                      <defs>
+                        <linearGradient id="half">
+                          <stop offset="50%" stop-color="currentColor" />
+                          <stop offset="50%" stop-color="lightgray" />
+                        </linearGradient>
+                      </defs>
+                      <path
+                        fill="url(#half)"
+                        d="M12 .587l3.668 7.431 8.2 1.192-5.934 
+                            5.782 1.402 8.173L12 18.896l-7.336 
+                            3.852 1.402-8.173L.132 9.21l8.2-1.192z"
+                      />
+                    </svg>
+                  </div>
+                </div>
+                <div
+                  class="flex items-center gap-5 border-t border-solid border-gray-200 pt-3"
+                >
+                  <div class="block">
+                    <h5
+                      class="text-gray-900 font-medium transition-all duration-500 mb-1"
+                    >
+                      APOORVA
+                    </h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 6 -->
+            <div class="swiper-slide">
+              <div
+                class="group bg-white border border-solid border-theme2/20 rounded-xl p-5 transition-all duration-500 w-full mx-auto hover:shadow-sm slide_active:border-indigo-600"
+              >
+                <div>
+                  <h3
+                    class="font-semibold text-xl lg:text-2xl mb-2 font-cormorant-garamond"
+                  >
+                    Pre-Wedding
+                  </h3>
+                  <p
+                    class="text-base text-gray-600 leading-6 italic font-mulish transition-all duration-500 pb-2 group-hover:text-gray-800 slide_active:text-gray-800"
+                  >
+                    They asked about the vibe I wanted before the shoot and
+                    nailed it perfectly! The pictures look fun, real, and full
+                    of energy — just as I imagined.
+                  </p>
+                  <div class="flex items-center mb-4">
+                    <div class="text-amber-400 text-xl">
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="flex items-center gap-5 border-t border-solid border-gray-200 pt-3"
+                >
+                  <div class="block">
+                    <h5
+                      class="text-gray-900 font-medium transition-all duration-500 mb-1"
+                    >
+                      Priyanshi
+                    </h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 7 -->
+            <div class="swiper-slide">
+              <div
+                class="group bg-white border border-solid border-theme2/20 rounded-xl p-5 transition-all duration-500 w-full mx-auto hover:shadow-sm slide_active:border-indigo-600"
+              >
+                <div>
+                  <h3
+                    class="font-semibold text-xl lg:text-2xl mb-2 font-cormorant-garamond"
+                  >
+                    Office Opening
+                  </h3>
+                  <p
+                    class="text-base text-gray-600 leading-6 italic font-mulish transition-all duration-500 pb-2 group-hover:text-gray-800 slide_active:text-gray-800"
+                  >
+                    We worked with Studio for our office inauguration, they were
+                    exceptional! They understood our brand perfectly, captured
+                    the energy and emotion of the day beautifully.
+                  </p>
+                  <div class="flex space-x-1 mb-4">
+                    <!-- 4 full stars -->
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <svg
+                      class="w-6 h-6 text-yellow-400"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.174c.969 0 1.371 1.24.588 1.81l-3.379 2.455a1 1 0 00-.364 1.118l1.286 3.97c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.952 2.911c-.784.57-1.838-.196-1.539-1.118l1.285-3.97a1 1 0 00-.364-1.118L2.05 9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 1 0 00.95-.69l1.287-3.97z"
+                      />
+                    </svg>
+                    <!-- Half star -->
+                    <svg
+                      class="w-[23px] text-yellow-400"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                    >
+                      <defs>
+                        <linearGradient id="half">
+                          <stop offset="50%" stop-color="currentColor" />
+                          <stop offset="50%" stop-color="lightgray" />
+                        </linearGradient>
+                      </defs>
+                      <path
+                        fill="url(#half)"
+                        d="M12 .587l3.668 7.431 8.2 1.192-5.934 
+                            5.782 1.402 8.173L12 18.896l-7.336 
+                            3.852 1.402-8.173L.132 9.21l8.2-1.192z"
+                      />
+                    </svg>
+                  </div>
+                </div>
+                <div
+                  class="flex items-center gap-5 border-t border-solid border-gray-200 pt-3"
+                >
+                  <div class="block">
+                    <h5
+                      class="text-gray-900 font-medium transition-all duration-500 mb-1"
+                    >
+                      BAJAJ AND SONS
+                    </h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 8 -->
+            <div class="swiper-slide">
+              <div
+                class="group bg-white border border-solid border-theme2/20 rounded-xl p-5 transition-all duration-500 w-full mx-auto hover:shadow-sm slide_active:border-indigo-600"
+              >
+                <div>
+                  <h3
+                    class="font-semibold text-xl lg:text-2xl mb-2 font-cormorant-garamond"
+                  >
+                    Maternity
+                  </h3>
+                  <p
+                    class="text-base text-gray-600 leading-6 italic font-mulish transition-all duration-500 pb-2 group-hover:text-gray-800 slide_active:text-gray-800"
+                  >
+                    They customized everything — from the location to the outfit
+                    ideas — based on my comfort. It really felt like the shoot
+                    was made for me.
+                  </p>
+                  <div class="flex items-center mb-4">
+                    <div class="text-amber-400 text-xl">
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="flex items-center gap-5 border-t border-solid border-gray-200 pt-3"
+                >
+                  <div class="block">
+                    <h5
+                      class="text-gray-900 font-medium transition-all duration-500 mb-1"
+                    >
+                      ANSHIKA NEEMA
+                    </h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4 text-center">
+        <h2
+          class="text-4xl font-cormorant-garamond font-bold text-theme3 mb-3 uppercase tracking-widest"
+        >
+          Moments in Motion
+        </h2>
+        <p class="text-gray-600 max-w-2xl mx-auto mb-12 font-mulish">
+          A cinematic glimpse into timeless emotions, weddings, and stories
+          captured with passion and perfection.
+        </p>
+
+        <!-- Instagram Embed Grid -->
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center px-6"
+        >
+          <!-- Post 1 -->
+          <blockquote
+            class="instagram-media"
+            instgrm-permalink="https://www.instagram.com/p/DOIyZ1ij5NK/?utm_source=ig_embed&amp;utm_campaign=loading"
+            instgrm-version="14"
+            style="
+              background: #fff;
+              border: 0;
+              border-radius: 3px;
+              box-shadow:
+                0 0 1px 0 rgba(0, 0, 0, 0.5),
+                0 1px 10px 0 rgba(0, 0, 0, 0.15);
+              margin: 1px;
+              max-width: 540px;
+              min-width: 326px;
+              padding: 0;
+              width: 99.375%;
+              width: -webkit-calc(100% - 2px);
+              width: calc(100% - 2px);
+            "
+          >
+            <div style="padding: 16px">
+              <a
+                href="https://www.instagram.com/p/DOIyZ1ij5NK/?utm_source=ig_embed&amp;utm_campaign=loading"
+                style="
+                  background: #ffffff;
+                  line-height: 0;
+                  padding: 0 0;
+                  text-align: center;
+                  text-decoration: none;
+                  width: 100%;
+                "
+                target="_blank"
+              >
+                <div
+                  style="
+                    display: flex;
+                    flex-direction: row;
+                    align-items: center;
+                  "
+                >
+                  <div
+                    style="
+                      background-color: #f4f4f4;
+                      border-radius: 50%;
+                      flex-grow: 0;
+                      height: 40px;
+                      margin-right: 14px;
+                      width: 40px;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      display: flex;
+                      flex-direction: column;
+                      flex-grow: 1;
+                      justify-content: center;
+                    "
+                  >
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        border-radius: 4px;
+                        flex-grow: 0;
+                        height: 14px;
+                        margin-bottom: 6px;
+                        width: 100px;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        border-radius: 4px;
+                        flex-grow: 0;
+                        height: 14px;
+                        width: 60px;
+                      "
+                    ></div>
+                  </div>
+                </div>
+                <div style="padding: 19% 0"></div>
+                <div
+                  style="
+                    display: block;
+                    height: 50px;
+                    margin: 0 auto 12px;
+                    width: 50px;
+                  "
+                >
+                  <svg
+                    width="50px"
+                    height="50px"
+                    viewBox="0 0 60 60"
+                    version="1.1"
+                    xmlns="https://www.w3.org/2000/svg"
+                    xmlns:xlink="https://www.w3.org/1999/xlink"
+                  >
+                    <g
+                      stroke="none"
+                      stroke-width="1"
+                      fill="none"
+                      fill-rule="evenodd"
+                    >
+                      <g
+                        transform="translate(-511.000000, -20.000000)"
+                        fill="#000000"
+                      >
+                        <g>
+                          <path
+                            d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"
+                          ></path>
+                        </g>
+                      </g>
+                    </g>
+                  </svg>
+                </div>
+                <div style="padding-top: 8px">
+                  <div
+                    style="
+                      color: #3897f0;
+                      font-family: Arial, sans-serif;
+                      font-size: 14px;
+                      font-style: normal;
+                      font-weight: 550;
+                      line-height: 18px;
+                    "
+                  >
+                    View this post on Instagram
+                  </div>
+                </div>
+                <div style="padding: 12.5% 0"></div>
+                <div
+                  style="
+                    display: flex;
+                    flex-direction: row;
+                    margin-bottom: 14px;
+                    align-items: center;
+                  "
+                >
+                  <div>
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        border-radius: 50%;
+                        height: 12.5px;
+                        width: 12.5px;
+                        transform: translateX(0px) translateY(7px);
+                      "
+                    ></div>
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        height: 12.5px;
+                        transform: rotate(-45deg) translateX(3px)
+                          translateY(1px);
+                        width: 12.5px;
+                        flex-grow: 0;
+                        margin-right: 14px;
+                        margin-left: 2px;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        border-radius: 50%;
+                        height: 12.5px;
+                        width: 12.5px;
+                        transform: translateX(9px) translateY(-18px);
+                      "
+                    ></div>
+                  </div>
+                  <div style="margin-left: 8px">
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        border-radius: 50%;
+                        flex-grow: 0;
+                        height: 20px;
+                        width: 20px;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        width: 0;
+                        height: 0;
+                        border-top: 2px solid transparent;
+                        border-left: 6px solid #f4f4f4;
+                        border-bottom: 2px solid transparent;
+                        transform: translateX(16px) translateY(-4px)
+                          rotate(30deg);
+                      "
+                    ></div>
+                  </div>
+                  <div style="margin-left: auto">
+                    <div
+                      style="
+                        width: 0px;
+                        border-top: 8px solid #f4f4f4;
+                        border-right: 8px solid transparent;
+                        transform: translateY(16px);
+                      "
+                    ></div>
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        flex-grow: 0;
+                        height: 12px;
+                        width: 16px;
+                        transform: translateY(-4px);
+                      "
+                    ></div>
+                    <div
+                      style="
+                        width: 0;
+                        height: 0;
+                        border-top: 8px solid #f4f4f4;
+                        border-left: 8px solid transparent;
+                        transform: translateY(-4px) translateX(8px);
+                      "
+                    ></div>
+                  </div>
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    flex-direction: column;
+                    flex-grow: 1;
+                    justify-content: center;
+                    margin-bottom: 24px;
+                  "
+                >
+                  <div
+                    style="
+                      background-color: #f4f4f4;
+                      border-radius: 4px;
+                      flex-grow: 0;
+                      height: 14px;
+                      margin-bottom: 6px;
+                      width: 224px;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      background-color: #f4f4f4;
+                      border-radius: 4px;
+                      flex-grow: 0;
+                      height: 14px;
+                      width: 144px;
+                    "
+                  ></div></div
+              ></a>
+              <p
+                style="
+                  color: #c9c8cd;
+                  font-family: Arial, sans-serif;
+                  font-size: 14px;
+                  line-height: 17px;
+                  margin-bottom: 0;
+                  margin-top: 8px;
+                  overflow: hidden;
+                  padding: 8px 0 7px;
+                  text-align: center;
+                  text-overflow: ellipsis;
+                  white-space: nowrap;
+                "
+              >
+                <a
+                  href="https://www.instagram.com/p/DOIyZ1ij5NK/?utm_source=ig_embed&amp;utm_campaign=loading"
+                  style="
+                    color: #c9c8cd;
+                    font-family: Arial, sans-serif;
+                    font-size: 14px;
+                    font-style: normal;
+                    font-weight: normal;
+                    line-height: 17px;
+                    text-decoration: none;
+                  "
+                  target="_blank"
+                  >A post shared by Best wedding photographer indore. india |
+                  Studio (@studio)</a
+                >
+              </p>
+            </div>
+          </blockquote>
+          <script async src="//www.instagram.com/embed.js"></script>
+
+          <!-- Post 2 -->
+          <blockquote
+            class="instagram-media"
+            instgrm-permalink="https://www.instagram.com/p/DMulgUGxv09/?utm_source=ig_embed&amp;utm_campaign=loading"
+            instgrm-version="14"
+            style="
+              background: #fff;
+              border: 0;
+              border-radius: 3px;
+              box-shadow:
+                0 0 1px 0 rgba(0, 0, 0, 0.5),
+                0 1px 10px 0 rgba(0, 0, 0, 0.15);
+              margin: 1px;
+              max-width: 540px;
+              min-width: 326px;
+              padding: 0;
+              width: 99.375%;
+              width: -webkit-calc(100% - 2px);
+              width: calc(100% - 2px);
+            "
+          >
+            <div style="padding: 16px">
+              <a
+                href="https://www.instagram.com/p/DMulgUGxv09/?utm_source=ig_embed&amp;utm_campaign=loading"
+                style="
+                  background: #ffffff;
+                  line-height: 0;
+                  padding: 0 0;
+                  text-align: center;
+                  text-decoration: none;
+                  width: 100%;
+                "
+                target="_blank"
+              >
+                <div
+                  style="
+                    display: flex;
+                    flex-direction: row;
+                    align-items: center;
+                  "
+                >
+                  <div
+                    style="
+                      background-color: #f4f4f4;
+                      border-radius: 50%;
+                      flex-grow: 0;
+                      height: 40px;
+                      margin-right: 14px;
+                      width: 40px;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      display: flex;
+                      flex-direction: column;
+                      flex-grow: 1;
+                      justify-content: center;
+                    "
+                  >
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        border-radius: 4px;
+                        flex-grow: 0;
+                        height: 14px;
+                        margin-bottom: 6px;
+                        width: 100px;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        border-radius: 4px;
+                        flex-grow: 0;
+                        height: 14px;
+                        width: 60px;
+                      "
+                    ></div>
+                  </div>
+                </div>
+                <div style="padding: 19% 0"></div>
+                <div
+                  style="
+                    display: block;
+                    height: 50px;
+                    margin: 0 auto 12px;
+                    width: 50px;
+                  "
+                >
+                  <svg
+                    width="50px"
+                    height="50px"
+                    viewBox="0 0 60 60"
+                    version="1.1"
+                    xmlns="https://www.w3.org/2000/svg"
+                    xmlns:xlink="https://www.w3.org/1999/xlink"
+                  >
+                    <g
+                      stroke="none"
+                      stroke-width="1"
+                      fill="none"
+                      fill-rule="evenodd"
+                    >
+                      <g
+                        transform="translate(-511.000000, -20.000000)"
+                        fill="#000000"
+                      >
+                        <g>
+                          <path
+                            d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"
+                          ></path>
+                        </g>
+                      </g>
+                    </g>
+                  </svg>
+                </div>
+                <div style="padding-top: 8px">
+                  <div
+                    style="
+                      color: #3897f0;
+                      font-family: Arial, sans-serif;
+                      font-size: 14px;
+                      font-style: normal;
+                      font-weight: 550;
+                      line-height: 18px;
+                    "
+                  >
+                    View this post on Instagram
+                  </div>
+                </div>
+                <div style="padding: 12.5% 0"></div>
+                <div
+                  style="
+                    display: flex;
+                    flex-direction: row;
+                    margin-bottom: 14px;
+                    align-items: center;
+                  "
+                >
+                  <div>
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        border-radius: 50%;
+                        height: 12.5px;
+                        width: 12.5px;
+                        transform: translateX(0px) translateY(7px);
+                      "
+                    ></div>
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        height: 12.5px;
+                        transform: rotate(-45deg) translateX(3px)
+                          translateY(1px);
+                        width: 12.5px;
+                        flex-grow: 0;
+                        margin-right: 14px;
+                        margin-left: 2px;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        border-radius: 50%;
+                        height: 12.5px;
+                        width: 12.5px;
+                        transform: translateX(9px) translateY(-18px);
+                      "
+                    ></div>
+                  </div>
+                  <div style="margin-left: 8px">
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        border-radius: 50%;
+                        flex-grow: 0;
+                        height: 20px;
+                        width: 20px;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        width: 0;
+                        height: 0;
+                        border-top: 2px solid transparent;
+                        border-left: 6px solid #f4f4f4;
+                        border-bottom: 2px solid transparent;
+                        transform: translateX(16px) translateY(-4px)
+                          rotate(30deg);
+                      "
+                    ></div>
+                  </div>
+                  <div style="margin-left: auto">
+                    <div
+                      style="
+                        width: 0px;
+                        border-top: 8px solid #f4f4f4;
+                        border-right: 8px solid transparent;
+                        transform: translateY(16px);
+                      "
+                    ></div>
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        flex-grow: 0;
+                        height: 12px;
+                        width: 16px;
+                        transform: translateY(-4px);
+                      "
+                    ></div>
+                    <div
+                      style="
+                        width: 0;
+                        height: 0;
+                        border-top: 8px solid #f4f4f4;
+                        border-left: 8px solid transparent;
+                        transform: translateY(-4px) translateX(8px);
+                      "
+                    ></div>
+                  </div>
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    flex-direction: column;
+                    flex-grow: 1;
+                    justify-content: center;
+                    margin-bottom: 24px;
+                  "
+                >
+                  <div
+                    style="
+                      background-color: #f4f4f4;
+                      border-radius: 4px;
+                      flex-grow: 0;
+                      height: 14px;
+                      margin-bottom: 6px;
+                      width: 224px;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      background-color: #f4f4f4;
+                      border-radius: 4px;
+                      flex-grow: 0;
+                      height: 14px;
+                      width: 144px;
+                    "
+                  ></div></div
+              ></a>
+              <p
+                style="
+                  color: #c9c8cd;
+                  font-family: Arial, sans-serif;
+                  font-size: 14px;
+                  line-height: 17px;
+                  margin-bottom: 0;
+                  margin-top: 8px;
+                  overflow: hidden;
+                  padding: 8px 0 7px;
+                  text-align: center;
+                  text-overflow: ellipsis;
+                  white-space: nowrap;
+                "
+              >
+                <a
+                  href="https://www.instagram.com/p/DMulgUGxv09/?utm_source=ig_embed&amp;utm_campaign=loading"
+                  style="
+                    color: #c9c8cd;
+                    font-family: Arial, sans-serif;
+                    font-size: 14px;
+                    font-style: normal;
+                    font-weight: normal;
+                    line-height: 17px;
+                    text-decoration: none;
+                  "
+                  target="_blank"
+                  >A post shared by Best wedding photographer indore. india |
+                  Studio (@studio)</a
+                >
+              </p>
+            </div>
+          </blockquote>
+          <script async src="//www.instagram.com/embed.js"></script>
+
+          <!-- Post 3 -->
+          <blockquote
+            class="instagram-media"
+            instgrm-permalink="https://www.instagram.com/reel/DPY5MwCD4Vj/?utm_source=ig_embed&amp;utm_campaign=loading"
+            instgrm-version="14"
+            style="
+              background: #fff;
+              border: 0;
+              border-radius: 3px;
+              box-shadow:
+                0 0 1px 0 rgba(0, 0, 0, 0.5),
+                0 1px 10px 0 rgba(0, 0, 0, 0.15);
+              margin: 1px;
+              max-width: 540px;
+              min-width: 326px;
+              padding: 0;
+              width: 99.375%;
+              width: -webkit-calc(100% - 2px);
+              width: calc(100% - 2px);
+            "
+          >
+            <div style="padding: 16px">
+              <a
+                href="https://www.instagram.com/reel/DPY5MwCD4Vj/?utm_source=ig_embed&amp;utm_campaign=loading"
+                style="
+                  background: #ffffff;
+                  line-height: 0;
+                  padding: 0 0;
+                  text-align: center;
+                  text-decoration: none;
+                  width: 100%;
+                "
+                target="_blank"
+              >
+                <div
+                  style="
+                    display: flex;
+                    flex-direction: row;
+                    align-items: center;
+                  "
+                >
+                  <div
+                    style="
+                      background-color: #f4f4f4;
+                      border-radius: 50%;
+                      flex-grow: 0;
+                      height: 40px;
+                      margin-right: 14px;
+                      width: 40px;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      display: flex;
+                      flex-direction: column;
+                      flex-grow: 1;
+                      justify-content: center;
+                    "
+                  >
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        border-radius: 4px;
+                        flex-grow: 0;
+                        height: 14px;
+                        margin-bottom: 6px;
+                        width: 100px;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        border-radius: 4px;
+                        flex-grow: 0;
+                        height: 14px;
+                        width: 60px;
+                      "
+                    ></div>
+                  </div>
+                </div>
+                <div style="padding: 19% 0"></div>
+                <div
+                  style="
+                    display: block;
+                    height: 50px;
+                    margin: 0 auto 12px;
+                    width: 50px;
+                  "
+                >
+                  <svg
+                    width="50px"
+                    height="50px"
+                    viewBox="0 0 60 60"
+                    version="1.1"
+                    xmlns="https://www.w3.org/2000/svg"
+                    xmlns:xlink="https://www.w3.org/1999/xlink"
+                  >
+                    <g
+                      stroke="none"
+                      stroke-width="1"
+                      fill="none"
+                      fill-rule="evenodd"
+                    >
+                      <g
+                        transform="translate(-511.000000, -20.000000)"
+                        fill="#000000"
+                      >
+                        <g>
+                          <path
+                            d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"
+                          ></path>
+                        </g>
+                      </g>
+                    </g>
+                  </svg>
+                </div>
+                <div style="padding-top: 8px">
+                  <div
+                    style="
+                      color: #3897f0;
+                      font-family: Arial, sans-serif;
+                      font-size: 14px;
+                      font-style: normal;
+                      font-weight: 550;
+                      line-height: 18px;
+                    "
+                  >
+                    View this post on Instagram
+                  </div>
+                </div>
+                <div style="padding: 12.5% 0"></div>
+                <div
+                  style="
+                    display: flex;
+                    flex-direction: row;
+                    margin-bottom: 14px;
+                    align-items: center;
+                  "
+                >
+                  <div>
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        border-radius: 50%;
+                        height: 12.5px;
+                        width: 12.5px;
+                        transform: translateX(0px) translateY(7px);
+                      "
+                    ></div>
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        height: 12.5px;
+                        transform: rotate(-45deg) translateX(3px)
+                          translateY(1px);
+                        width: 12.5px;
+                        flex-grow: 0;
+                        margin-right: 14px;
+                        margin-left: 2px;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        border-radius: 50%;
+                        height: 12.5px;
+                        width: 12.5px;
+                        transform: translateX(9px) translateY(-18px);
+                      "
+                    ></div>
+                  </div>
+                  <div style="margin-left: 8px">
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        border-radius: 50%;
+                        flex-grow: 0;
+                        height: 20px;
+                        width: 20px;
+                      "
+                    ></div>
+                    <div
+                      style="
+                        width: 0;
+                        height: 0;
+                        border-top: 2px solid transparent;
+                        border-left: 6px solid #f4f4f4;
+                        border-bottom: 2px solid transparent;
+                        transform: translateX(16px) translateY(-4px)
+                          rotate(30deg);
+                      "
+                    ></div>
+                  </div>
+                  <div style="margin-left: auto">
+                    <div
+                      style="
+                        width: 0px;
+                        border-top: 8px solid #f4f4f4;
+                        border-right: 8px solid transparent;
+                        transform: translateY(16px);
+                      "
+                    ></div>
+                    <div
+                      style="
+                        background-color: #f4f4f4;
+                        flex-grow: 0;
+                        height: 12px;
+                        width: 16px;
+                        transform: translateY(-4px);
+                      "
+                    ></div>
+                    <div
+                      style="
+                        width: 0;
+                        height: 0;
+                        border-top: 8px solid #f4f4f4;
+                        border-left: 8px solid transparent;
+                        transform: translateY(-4px) translateX(8px);
+                      "
+                    ></div>
+                  </div>
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    flex-direction: column;
+                    flex-grow: 1;
+                    justify-content: center;
+                    margin-bottom: 24px;
+                  "
+                >
+                  <div
+                    style="
+                      background-color: #f4f4f4;
+                      border-radius: 4px;
+                      flex-grow: 0;
+                      height: 14px;
+                      margin-bottom: 6px;
+                      width: 224px;
+                    "
+                  ></div>
+                  <div
+                    style="
+                      background-color: #f4f4f4;
+                      border-radius: 4px;
+                      flex-grow: 0;
+                      height: 14px;
+                      width: 144px;
+                    "
+                  ></div></div
+              ></a>
+              <p
+                style="
+                  color: #c9c8cd;
+                  font-family: Arial, sans-serif;
+                  font-size: 14px;
+                  line-height: 17px;
+                  margin-bottom: 0;
+                  margin-top: 8px;
+                  overflow: hidden;
+                  padding: 8px 0 7px;
+                  text-align: center;
+                  text-overflow: ellipsis;
+                  white-space: nowrap;
+                "
+              >
+                <a
+                  href="https://www.instagram.com/reel/DPY5MwCD4Vj/?utm_source=ig_embed&amp;utm_campaign=loading"
+                  style="
+                    color: #c9c8cd;
+                    font-family: Arial, sans-serif;
+                    font-size: 14px;
+                    font-style: normal;
+                    font-weight: normal;
+                    line-height: 17px;
+                    text-decoration: none;
+                  "
+                  target="_blank"
+                  >A post shared by Abhishek Ambekar (@rajshree_studio)</a
+                >
+              </p>
+            </div>
+          </blockquote>
+          <script async src="//www.instagram.com/embed.js"></script>
+        </div>
+
+        <!-- Button -->
+        <div class="mt-10">
+          <a
+            href="https://www.instagram.com/studio/"
+            target="_blank"
+            class="inline-block bg-theme1 text-white px-8 py-3 rounded-full font-medium tracking-wide hover:bg-theme5 transition-all"
+          >
+            Follow Us on Instagram
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Watch the Magic Unfold Section -->
+    <section class="py-6 sm:py-8 lg:py-20">
+      <div class="mx-auto lg:max-w-[1300px] px-4 md:px-8">
+        <!-- Section Header -->
+        <div
+          class="mb-4 flex items-center justify-between gap-8 sm:mb-8 md:mb-8"
+        >
+          <div class="flex items-center gap-12">
+            <h2
+              class="text-3xl lg:font-6xl font-bold font-cormorant-garamond text-gray-800 lg:text-3xl"
+            >
+              Watch the Magic Unfold
+            </h2>
+          </div>
+
+          <a
+            href="/gallery"
+            class="inline-block rounded-full border bg-white px-4 py-1 text-center text-sm font-semibold text-gray-600 outline-none ring-indigo-300 transition duration-100 hover:bg-gray-100 focus-visible:ring active:bg-gray-200 md:px-8 md:py-3 md:text-base"
+          >
+            More
+          </a>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="grid grid-cols-2 gap-4 sm:grid-cols-3 md:gap-6 xl:gap-8">
+          <!-- Image Card Template -->
+          <!-- 1 -->
+          <div
+            class="gallery-card relative flex h-48 md:h-80 overflow-hidden rounded-lg bg-gray-100 shadow-lg"
+          >
+            <div
+              class="skeleton absolute inset-0 rounded-lg bg-gradient-to-r from-gray-200 via-gray-300 to-gray-200 bg-[length:400%_100%] animate-shimmer"
+            ></div>
+            <img
+              src="/images/services.png"
+              alt="Pre Wedding Moment"
+              class="gallery-img absolute inset-0 h-full w-full object-cover object-center opacity-0 scale-95 transition-all duration-700"
+              loading="lazy"
+            />
+            <div
+              class="pointer-events-none absolute inset-0 bg-gradient-to-t from-gray-800 via-transparent to-transparent opacity-50"
+            ></div>
+          </div>
+
+          <!-- 2 -->
+          <div
+            class="gallery-card relative flex h-48 md:col-span-2 md:h-80 overflow-hidden rounded-lg bg-gray-100 shadow-lg"
+          >
+            <div
+              class="skeleton absolute inset-0 rounded-lg bg-gradient-to-r from-gray-200 via-gray-300 to-gray-200 bg-[length:400%_100%] animate-shimmer"
+            ></div>
+            <img
+              src=""
+              alt="Wedding Couple"
+              class="gallery-img absolute inset-0 h-full w-full object-cover object-center opacity-0 scale-95 transition-all duration-700"
+              loading="lazy"
+            />
+            <div
+              class="pointer-events-none absolute inset-0 bg-gradient-to-t from-gray-800 via-transparent to-transparent opacity-50"
+            ></div>
+          </div>
+
+          <!-- 3 -->
+          <div
+            class="gallery-card relative flex h-48 md:col-span-2 md:h-80 overflow-hidden rounded-lg bg-gray-100 shadow-lg"
+          >
+            <div
+              class="skeleton absolute inset-0 rounded-lg bg-gradient-to-r from-gray-200 via-gray-300 to-gray-200 bg-[length:400%_100%] animate-shimmer"
+            ></div>
+            <img
+              src="/images/service-4.png"
+              alt="Cinematic Pre Wedding"
+              class="gallery-img absolute inset-0 h-full w-full object-cover object-center opacity-0 scale-95 transition-all duration-700"
+              loading="lazy"
+            />
+            <div
+              class="pointer-events-none absolute inset-0 bg-gradient-to-t from-gray-800 via-transparent to-transparent opacity-50"
+            ></div>
+          </div>
+
+          <!-- 4 -->
+          <div
+            class="gallery-card relative flex h-48 md:h-80 overflow-hidden rounded-lg bg-gray-100 shadow-lg"
+          >
+            <div
+              class="skeleton absolute inset-0 rounded-lg bg-gradient-to-r from-gray-200 via-gray-300 to-gray-200 bg-[length:400%_100%] animate-shimmer"
+            ></div>
+            <img
+              src="/images/service-1.png"
+              alt="Maternity Shoot"
+              class="gallery-img absolute inset-0 h-full w-full object-cover object-center opacity-0 scale-95 transition-all duration-700"
+              loading="lazy"
+            />
+            <div
+              class="pointer-events-none absolute inset-0 bg-gradient-to-t from-gray-800 via-transparent to-transparent opacity-50"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom Tailwind Animation -->
+
+    <%- include('components/footer') %>
+
+    <!-- Lazy Loader Script -->
+    <script>
+      (function () {
+        function loadImg(img) {
+          return new Promise((resolve, reject) => {
+            const src = img.getAttribute("src");
+            if (!src) return reject();
+            img.src = src;
+            img.onload = () => resolve(img);
+            img.onerror = () => reject(img);
+          });
+        }
+
+        const images = document.querySelectorAll(".gallery-img");
+        const io = new IntersectionObserver(
+          (entries, observer) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) return;
+              const img = entry.target;
+              observer.unobserve(img);
+
+              loadImg(img)
+                .then(() => {
+                  const skeleton = img
+                    .closest(".gallery-card")
+                    .querySelector(".skeleton");
+                  skeleton && skeleton.remove();
+                  img.classList.remove("opacity-0", "scale-95");
+                  img.classList.add("opacity-100", "scale-100");
+                })
+                .catch(() => {
+                  const skeleton = img
+                    .closest(".gallery-card")
+                    .querySelector(".skeleton");
+                  skeleton && skeleton.remove();
+                  img.style.backgroundColor = "#e2e2e2";
+                });
+            });
+          },
+          { rootMargin: "200px", threshold: 0.1 },
+        );
+
+        images.forEach((img) => io.observe(img));
+      })();
+    </script>
+    <!-- swipper script  -->
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+
+    <!-- Initialize AOS -->
+
+    <!-- testimonial  -->
+    <script>
+      var swiper = new Swiper(".mySwiper", {
+        slidesPerView: 1,
+        spaceBetween: 32,
+        loop: true,
+        centeredSlides: true,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        autoplay: {
+          delay: 2500,
+          disableOnInteraction: false,
+        },
+        breakpoints: {
+          640: {
+            slidesPerView: 1,
+            spaceBetween: 32,
+          },
+          768: {
+            slidesPerView: 2,
+            spaceBetween: 32,
+          },
+          1024: {
+            slidesPerView: 3,
+            spaceBetween: 32,
+          },
+        },
+      });
+    </script>
+
+    <!-- product -->
+    <script>
+      var productRage = new Swiper(".swiper-container.productRage", {
+        spaceBetween: 30,
+        slidesPerView: 4,
+        setWrapperSize: true,
+        centeredSlides: false,
+        loop: true,
+        speed: 3000,
+        autoplay: {
+          delay: 2000,
+          disableOnInteraction: true,
+        },
+        breakpoints: {
+          961: { slidesPerView: 3 },
+          740: { slidesPerView: 3 },
+          420: { slidesPerView: 2 },
+          140: { slidesPerView: 1 },
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+      });
+    </script>
+    <script async src="//www.instagram.com/embed.js"></script>
+  </body>
+</html>
