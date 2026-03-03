@@ -118,6 +118,6 @@ app.post("/contact-form", async function (req, res) {
   }
 });
 
-app.listen(124, () => {
-  console.log("Working on port 124");
+app.listen(process.env.PORT || 124, () => {
+  console.log("Working on port", process.env.PORT || 124);
 });
